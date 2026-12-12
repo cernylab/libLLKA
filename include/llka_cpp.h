@@ -1317,7 +1317,7 @@ EMSCRIPTEN_BINDINGS(LLKA)
         _EMX_CLS_PROP_READONLY(nRows, LLKA::Matrix)
     ;
 
-    emscripten::enum_<LLKA_RetCode>("RetCode")
+    emscripten::enum_<LLKA_RetCode>("RetCode", emscripten::enum_value_type::number)
         _EMX_ENUM_VAL(LLKA_OK)
         _EMX_ENUM_VAL(LLKA_E_INVALID_ARGUMENT)
         _EMX_ENUM_VAL(LLKA_E_MISMATCHING_SIZES)
@@ -1455,13 +1455,13 @@ EMSCRIPTEN_BINDINGS(LLKA)
     // NtC
     //
 
-    emscripten::enum_<LLKA_CrossResidueMetric>("CrossResidueMetric")
+    emscripten::enum_<LLKA_CrossResidueMetric>("CrossResidueMetric", emscripten::enum_value_type::number)
         _EMX_ENUM_VAL(LLKA_XR_DIST_CC)
         _EMX_ENUM_VAL(LLKA_XR_DIST_NN)
         _EMX_ENUM_VAL(LLKA_XR_TOR_MU)
     ;
 
-    emscripten::enum_<LLKA_DinucleotideTorsion>("DinucleotideTorsion")
+    emscripten::enum_<LLKA_DinucleotideTorsion>("DinucleotideTorsion", emscripten::enum_value_type::number)
         _EMX_ENUM_VAL(LLKA_TOR_DELTA_1)
         _EMX_ENUM_VAL(LLKA_TOR_EPSILON_1)
         _EMX_ENUM_VAL(LLKA_TOR_ZETA_1)
@@ -1473,7 +1473,7 @@ EMSCRIPTEN_BINDINGS(LLKA)
         _EMX_ENUM_VAL(LLKA_TOR_CHI_2)
     ;
 
-    emscripten::enum_<LLKA_CANA>("CANA")
+    emscripten::enum_<LLKA_CANA>("CANA", emscripten::enum_value_type::number)
         _EMX_ENUM_VAL(LLKA_AAA)
         _EMX_ENUM_VAL(LLKA_AAw)
         _EMX_ENUM_VAL(LLKA_AAu)
@@ -1491,7 +1491,7 @@ EMSCRIPTEN_BINDINGS(LLKA)
         _EMX_ENUM_VAL(LLKA_INVALID_CANA)
     ;
 
-    emscripten::enum_<LLKA_NtC>("NtC")
+    emscripten::enum_<LLKA_NtC>("NtC", emscripten::enum_value_type::number)
         _EMX_ENUM_VAL(LLKA_AA00)
         _EMX_ENUM_VAL(LLKA_AA02)
         _EMX_ENUM_VAL(LLKA_AA03)
@@ -1609,7 +1609,7 @@ EMSCRIPTEN_BINDINGS(LLKA)
         _EMX_VOF(name, LLKA::BackboneAtom)
     ;
 
-    emscripten::enum_<LLKA_BaseKind>("BaseKind")
+    emscripten::enum_<LLKA_BaseKind>("BaseKind", emscripten::enum_value_type::number)
         _EMX_ENUM_VAL(LLKA_PURINE)
         _EMX_ENUM_VAL(LLKA_PYRIMIDINE)
         _EMX_ENUM_VAL(LLKA_NON_STANDARD_BASE)
@@ -1749,7 +1749,7 @@ EMSCRIPTEN_BINDINGS(LLKA)
 
     emscripten::function("makeStdVectorCifDataBlock", &LLKA::makeStdVector<LLKA::CifData::Block>);
 
-    emscripten::enum_<LLKA_CifDataValueState>("CifDataValueState")
+    emscripten::enum_<LLKA_CifDataValueState>("CifDataValueState", emscripten::enum_value_type::number)
         _EMX_ENUM_VAL(LLKA_MINICIF_VALUE_SET)
         _EMX_ENUM_VAL(LLKA_MINICIF_VALUE_NONE)
         _EMX_ENUM_VAL(LLKA_MINICIF_VALUE_UNKW)
@@ -1831,7 +1831,7 @@ EMSCRIPTEN_BINDINGS(LLKA)
     // Nucleotide
     //
 
-    emscripten::enum_<LLKA_SugarPucker>("SugarPucker")
+    emscripten::enum_<LLKA_SugarPucker>("SugarPucker", emscripten::enum_value_type::number)
         _EMX_ENUM_VAL(LLKA_C3_ENDO)
         _EMX_ENUM_VAL(LLKA_C4_EXO)
         _EMX_ENUM_VAL(LLKA_O4_ENDO)
@@ -1845,7 +1845,7 @@ EMSCRIPTEN_BINDINGS(LLKA)
         _EMX_ENUM_VAL(LLKA_INVALID_SUGAR_PUCKER)
     ;
 
-    emscripten::enum_<LLKA_SugarPuckerNameBrevity>("SugarPuckerNameBrevity")
+    emscripten::enum_<LLKA_SugarPuckerNameBrevity>("SugarPuckerNameBrevity", emscripten::enum_value_type::number)
         _EMX_ENUM_VAL(LLKA_SPN_VERY_TERSE)
         _EMX_ENUM_VAL(LLKA_SPN_TERSE)
         _EMX_ENUM_VAL(LLKA_SPN_FANCY)
